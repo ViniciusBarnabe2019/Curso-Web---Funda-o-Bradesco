@@ -1,0 +1,63 @@
+* {
+    color: var(--fontColor);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--bg);
+}
+
+ul {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+li {
+    list-style: circle;
+}
+
+.list {
+    list-style: square;
+}
+
+#msg {
+    font-family: monospace;
+}
+
+.btn {
+    position: absolute;
+    top: 20px;
+    left: 250px;
+    border-radius: 50%;
+    border: none;
+    width: 50px;
+    height: 50px;
+    color: var(--fontColor);
+    background-color: var(--btnBg);
+}
+
+    .btn:focus {
+        outline-style: none;
+    }
+
+.light-theme {
+    --bg: var(--green) ; /*variavel global*/
+    --fontColor: var(--black); /*variavel global*/
+    --btnBg: var(--white);
+    --btnFtonColor: var(--black);
+}
+
+.dark-theme {
+    --bg: var(--black); /*variavel global*/
+    --fontColor: var(--green); /*variavel global*/
+    --btnBg: var(--white);
+    --btnFontColor: var(--black);
+}
+
+/* Root representa o HTML (Tag HTML/Raiz da Página) */
+/* Nela definimos variáveis globais --var: valor;*/ 
+/* cujas quais podem ser usadas no css da pagina inteira agr*/
+:root {
+    --green: #00FF00;
+    --white: #FFFFFF;
+    --black: #000000;
+}
